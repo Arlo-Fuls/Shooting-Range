@@ -38,7 +38,6 @@
 STEP 1 - HOME PAGE:
 - Add second image on pricing section, one at bottom left, other top right - photo van rooi trailer (tweak overall positioning)
 - crop image on home page (bullets) to be more square
-- Fix gallery media queries
 - Optimize images
 - Check accessibility
 - Check section linking met aria

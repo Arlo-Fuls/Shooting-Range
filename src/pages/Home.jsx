@@ -190,15 +190,15 @@ function HomePage({ pageInert, setPageInert }) {
   // FAQ ACCORDION TOGGLE
 
   // one open initially, rest closed
-  const [accordionStates, setAccordionStates] = useState([true, false, false, false, false, false, false, false, false]);
+  const [accordionStates, setAccordionStates] = useState([true, false, false, false, false, false, false, false, false, false]);
 
   const toggleAccordion = (id) => {
     if (accordionStates[id]) {
-      const tempArray = [false, false, false, false, false, false, false, false, false];
+      const tempArray = [false, false, false, false, false, false, false, false, false, false];
 
       setAccordionStates(tempArray);
     } else {
-      const tempArray = [false, false, false, false, false, false, false, false, false];
+      const tempArray = [false, false, false, false, false, false, false, false, false, false];
       tempArray[id] = true;
 
       setAccordionStates(tempArray);
@@ -672,6 +672,27 @@ function HomePage({ pageInert, setPageInert }) {
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-9" aria-labelledby="accordion-header-9" aria-hidden={!accordionStates[8]} hidden={!accordionStates[8]}>
                     Bathrooms are available on the range, and cold drinks and selected snacks can be purchased at the office if desired.
+                  </div>
+                </div>
+
+                {/* Fesivities */}
+                <div className="faq__question-container">
+                  <h3>
+                    <button
+                      className="accordion__header"
+                      id="accordion-header-10"
+                      aria-expanded={accordionStates[9]}
+                      aria-controls="accordion-panel-10"
+                      onClick={() => {
+                        toggleAccordion(9);
+                      }}
+                    >
+                      <span className="button__text">Are you open over the December festive season?</span>
+                      <img src={accordionStates[9] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                    </button>
+                  </h3>
+                  <div className="accordion__panel" id="accordion-panel-10" aria-labelledby="accordion-header-10" aria-hidden={!accordionStates[9]} hidden={!accordionStates[9]}>
+                    The range closes on .... 2026 and will reopen ...
                   </div>
                 </div>
               </div>
