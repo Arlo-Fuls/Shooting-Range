@@ -35,18 +35,25 @@
 
 # ANKIA PLAN OF ACTION
 
-STEP 3 - HOME PAGE:
+STEP 1 - HOME PAGE:
 - Add second image on pricing section, one at bottom left, other top right - photo van rooi trailer (tweak overall positioning)
 - crop image on home page (bullets) to be more square
+- Fix gallery media queries
 - Optimize images
 - Check accessibility
 - Check section linking met aria
 - Check all alt text for images and aria-hidden
 - Check lazy loading for images
 
+- FAQ add note oor closed for festive season vir 2026
 
-STEP 4 - TRAINERS:
+
+STEP 2 - TRAINERS:
 - Add button and modal to trainers, simple modal with names of trainers and their contact details
+
+
+STEP 3 - FIX:
+- Maak outline van logo dikker.
 
 
 # ARLO TO DO
