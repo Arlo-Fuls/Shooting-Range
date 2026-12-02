@@ -201,12 +201,20 @@ $bp-large: 75rem;
     gap: 5rem;
     min-height: 22rem;
 
+    @media screen and (max-width: $bp-medium) {
+      min-height: unset;
+    }
+
     .pricing__image-container {
 
       width: 50%;
       height: 19.8125rem;
 
       align-self: center;
+
+      @media screen and (max-width: $bp-large) {
+        height: 22rem;
+      }
 
     }
 
@@ -256,6 +264,17 @@ $bp-large: 75rem;
 
         // text-align: center;
         padding-bottom: 3rem;
+
+        @media screen and (max-width: $bp-large) {
+          font-size: 2.5rem;
+          line-height: 1.4;
+          padding-bottom: 2.5rem;
+        }
+
+        @media screen and (max-width: $bp-medium) {
+          font-size: 3rem;
+          padding-bottom: 3rem;
+        }
       }
 
       p {
@@ -273,6 +292,10 @@ $bp-large: 75rem;
     @media screen and (max-width: $bp-medium) {
       .pricing__image {
         width: 0;
+        display: none;
+      }
+
+      .pricing__image-container {
         display: none;
       }
 
@@ -1024,7 +1047,6 @@ $bp-large: 75rem;
 
     @media screen and (max-width: $bp-large) {
       width: 65%;
-
     }
 
     @media screen and (max-width: $bp-medium) {

@@ -246,15 +246,15 @@ function HomePage({ pageInert, setPageInert }) {
             <div className="pricing__image-container">
               <picture className="pricing__image">
                 {/*  <500   */}
-                <source media="(max-width: 31.25rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" />
+                {/* <source media="(max-width: 31.25rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" /> */}
                 {/*  > 500  */}
-                <source media="(max-width: 50rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" />
+                {/* <source media="(max-width: 50rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" /> */}
                 {/*  > 800  */}
-                <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" />
+                <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/welcome-1.webp" />
                 {/* >1200 */}
                 <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" />
                 {/*  Fallback Image  */}
-                <img decoding="async" src="src/assets/photos/fallback/welcome-1.png" alt="Bullets arranged on one of the tables on the range." />
+                <img decoding="async" src="src/assets/photos/fallback/welcome-1.png" alt="A rustic trailer beneath trees in front of the office." aria-hidden="true" />
               </picture>
             </div>
 
