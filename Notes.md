@@ -19,8 +19,7 @@
 - Check if should aria-hide content when inert as well
 
 <!-- OPTIMIZATION -->
-- optimize images
-- update SVGs
+
 - Check Deprecation Warning in vs code console
 - Fix errors in web console (Each child in a list should have a unique "key" prop.)
 - Clean up css and main code, delete all commented sections if happy, check to make reusable classes.
@@ -43,8 +42,6 @@ STEP 1 - HOME PAGE:
 - Check section linking met aria
 - Check all alt text for images and aria-hidden
 - Check lazy loading for images
-
-- FAQ add note oor closed for festive season vir 2026
 
 
 STEP 2 - TRAINERS:

@@ -198,16 +198,50 @@ $bp-large: 75rem;
 
   &__top {
     // Can change to make image stay right instead and decrease gap on left
-    gap: 3rem;
+    gap: 5rem;
+    min-height: 22rem;
+
+    .pricing__image-container {
+
+      width: 50%;
+      height: 19.8125rem;
+
+      align-self: center;
+
+    }
 
     .pricing__image {
-      padding-top: 5rem;
-      width: 50%;
+      width: 100%;
+      height: 100%;
+
+      position: relative;
+
+
+
+      &::after {
+        position: absolute;
+        content: "";
+        bottom: 0;
+        left: 0;
+
+        width: 0;
+        height: 0;
+
+        border-left: 2rem solid var(--black);
+        border-right: 2rem solid transparent;
+        border-top: 1.75rem solid transparent;
+        border-bottom: 1.75rem solid var(--black);
+      }
 
       img {
-        width: 17rem;
-        aspect-ratio: 3 / 4;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+        border-radius: 0.325rem;
+        overflow: hidden;
       }
+
     }
 
     .pricing__text {

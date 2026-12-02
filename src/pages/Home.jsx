@@ -243,15 +243,21 @@ function HomePage({ pageInert, setPageInert }) {
               <p>This family-run shooting range has been operating since 2008. We have 7 open-air ranges available for both training purposes and personal shooting, ranging between 25m and 100m. </p>
             </div>
 
-            {/* Clutter image -- UPDATE WHEN HAVE EDITED PHOTOS */}
-            <picture className="pricing__image">
-              {/*  Mobile Image  */}
-              <source media="(max-width: 600px)" srcSet="src/assets/clutter/Bullets.jpg" />
-              {/*  Desktop Image */}
-              <source media="(min-width: 601px)" srcSet="src/assets/clutter/Bullets.jpg" />
-              {/*  Fallback Image  */}
-              <img aria-hidden="true" decoding="async" loading="lazy" src="src/assets/clutter/Bullets.jpg" alt="Bullets aligned on an outdoor shooting table." />
-            </picture>
+            <div className="pricing__image-container">
+              <picture className="pricing__image">
+                {/*  <500   */}
+                <source media="(max-width: 31.25rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" />
+                {/*  > 500  */}
+                <source media="(max-width: 50rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" />
+                {/*  > 800  */}
+                <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" />
+                {/* >1200 */}
+                <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/welcome-1.webp" />
+                {/*  Fallback Image  */}
+                <img decoding="async" src="src/assets/photos/fallback/welcome-1.png" alt="Bullets arranged on one of the tables on the range." />
+              </picture>
+            </div>
+
           </div>
 
           <div className="pricing__bottom" inert={pageInert}>
@@ -692,7 +698,7 @@ function HomePage({ pageInert, setPageInert }) {
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-10" aria-labelledby="accordion-header-10" aria-hidden={!accordionStates[9]} hidden={!accordionStates[9]}>
-                    The range closes on .... 2026 and will reopen ...
+                    The range closes on 15 December 2026 and will reopen 4 January 2027.
                   </div>
                 </div>
               </div>
