@@ -1031,6 +1031,10 @@ $bp-large: 75rem;
       width: 100%;
     }
 
+    @media screen and (max-width: $bp-small) {
+      width: 85%;
+    }
+
     // &::after {
     //   position: absolute;
     //   content: "";
