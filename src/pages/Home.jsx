@@ -11,49 +11,49 @@ function HomePage({ pageInert, setPageInert }) {
   // UPDATE IMAGE ARRAYS FOR EDITED PHOTOS
   const [rangeImagesLarge, setRangeImagesLarge] = useState([
     {
-      src: "src/assets/images/Range1.jpg",
+      src: "src/assets/photos/large-screen/gallery-1.webp",
       alt: "The interior of the container on Range 1. There are tables and signs around the container, and a tree is visible at the center of the image.",
       head: "Range 1",
       text: ["Range 1 is our most decorated range, with storage containers, tables and seating. The firing point is 25m from the targets, and there is enough space to accomodate 10 shooters at the same time.", "Range 1 is used privately by the APSC group and is currently not available to the public or other training groups."],
     },
     {
-      src: "src/assets/images/Range2.jpg",
+      src: "src/assets/photos/large-screen/gallery-2.webp",
       alt: "A long open-aired range with 5 visible tables for shooters to stand.",
       head: "Range 2",
       text: ["Range 2 is our longest range, with a distance of 100m. It is split into 2 sections, each with 5 tables to accomodate simultanious shooters.", "It is also known as our Rifle Range since it is primarily used for rifle training, though other types of weapons can be used on it as well."],
     },
     {
-      src: "src/assets/images/Range3.jpg",
+      src: "src/assets/photos/large-screen/gallery-3.webp",
       alt: "A shorter range with two orange bins to use as tables. The images is framed by two trees.",
       head: "Range 3",
       text: ["Range 3 is a nice open space with some trees for shade. The firing point, which is marked by the orange bins, is 25m from the targets, and the space can allow 10 shooters to be active at the same time.", "The setup and distance is ideal for the use of weapons such as pistol, shot-gun, etc."],
     },
     {
-      src: "src/assets/images/Range4.jpg",
+      src: "src/assets/photos/large-screen/gallery-4.webp",
       alt: "A long and narrow range with a single table and 5 posts for targets visible in the distance.",
       head: "Range 4",
       text: ["Range 4 is a narrow range that is 50m long. There is one table on the range, but there is enough space to accomodate 5 shooters simultaniously.", "The enclosed space and distance makes the range good for long-range shooting practice, and ideal for .22."],
     },
     {
-      src: "src/assets/images/Range5.jpg",
+      src: "src/assets/photos/large-screen/gallery-5.webp",
       alt: "A wider range with 9 posts for targets visible behind 3 orange bins. The background of the image is covered by a mountain.",
       head: "Range 5",
       text: ["Range 5 has the most open space of the ranges, with no structures or trees. The firing points, marked by the orange bins, are 25m from the targets, and 10 shooters can be active at the same time.", "Due to its large open area, it is ideal for drive-by shooting and tactical training."],
     },
     {
-      src: "src/assets/images/Range6.jpg",
+      src: "src/assets/photos/large-screen/gallery-6.webp",
       alt: "A wide range with 10 posts for targets. The section has some shelter to protect from the sun, and there is an additional sheltered section with seating for bigger groups.",
       head: "Range 6",
       text: ["Range 6 has a sheltered seating area for shooters who are not actively shooting, and a shelter by the firing point to protect from the heat.", "The range is 25m long and can accomodate 10 shooters simultaniously. It is ideal for standard weapons like pistol, rifle, shotgun, etc."],
     },
     {
-      src: "src/assets/images/Range7.jpg",
+      src: "src/assets/photos/large-screen/gallery-7.webp",
       alt: "A longer range with a single table. There is a large tree providing shelter next to the table.",
       head: "Range 7",
       text: ["Range 7 is not yet NRCS accredited, though the process has been started.", "We hope to transform the range into a fixed tactical range in the future for those who do not have their own tactical training setup."],
     },
     {
-      src: "src/assets/images/river-range.jpg",
+      src: "src/assets/photos/large-screen/gallery-8.webp",
       alt: "A dried up river bed with trees and foliage.",
       head: "River Range",
       text: ["The River Range was developed in a long stretch of dried-up river. There are lots of trees and folliage, making it ideal for tactical training with obscured targets.", "Due to the risk of tactical training, it is currently only available to training groups."],
@@ -61,54 +61,54 @@ function HomePage({ pageInert, setPageInert }) {
   ]);
   const [rangeImagesMediumLarge, setRangeImagesMediumLarge] = useState([
     {
-      src: "src/assets/images/Range1.jpg"
+      src: "src/assets/photos/medium-large-screen/gallery-1.webp"
     },
     {
-      src: "src/assets/images/Range2.jpg"
+      src: "src/assets/photos/medium-large-screen/gallery-2.webp"
     },
     {
-      src: "src/assets/images/Range3.jpg"
+      src: "src/assets/photos/medium-large-screen/gallery-3.webp"
     },
     {
-      src: "src/assets/images/Range4.jpg"
+      src: "src/assets/photos/medium-large-screen/gallery-4.webp"
     },
     {
-      src: "src/assets/images/Range5.jpg"
+      src: "src/assets/photos/medium-large-screen/gallery-5.webp"
     },
     {
-      src: "src/assets/images/Range6.jpg"
+      src: "src/assets/photos/medium-large-screen/gallery-6.webp"
     },
     {
-      src: "src/assets/images/Range7.jpg"
+      src: "src/assets/photos/medium-large-screen/gallery-7.webp"
     },
     {
-      src: "src/assets/images/river-range.jpg"
+      src: "src/assets/photos/medium-large-screen/gallery-8.webp"
     },
   ]);
   const [rangeImagesMediumSmall, setRangeImagesMediumSmall] = useState([
     {
-      src: "src/assets/images/Range1.jpg"
+      src: "src/assets/photos/medium-small-screen/gallery-1.webp"
     },
     {
-      src: "src/assets/images/Range2.jpg"
+      src: "src/assets/photos/medium-small-screen/gallery-2.webp"
     },
     {
-      src: "src/assets/images/Range3.jpg"
+      src: "src/assets/photos/medium-small-screen/gallery-3.webp"
     },
     {
-      src: "src/assets/images/Range4.jpg"
+      src: "src/assets/photos/medium-small-screen/gallery-4.webp"
     },
     {
-      src: "src/assets/images/Range5.jpg"
+      src: "src/assets/photos/medium-small-screen/gallery-5.webp"
     },
     {
-      src: "src/assets/images/Range6.jpg"
+      src: "src/assets/photos/medium-small-screen/gallery-6.webp"
     },
     {
-      src: "src/assets/images/Range7.jpg"
+      src: "src/assets/photos/medium-small-screen/gallery-7.webp"
     },
     {
-      src: "src/assets/images/river-range.jpg"
+      src: "src/assets/photos/medium-small-screen/gallery-8.webp"
     },
   ]);
   const [rangeImagesSmall, setRangeImagesSmall] = useState([
@@ -134,33 +134,33 @@ function HomePage({ pageInert, setPageInert }) {
       src: "src/assets/images/Range7.jpg"
     },
     {
-      src: "src/assets/images/river-range.jpg"
+      src: "src/assets/photos/small-screen/gallery-8.webp"
     },
   ]);
   const [rangeImagesFallback, setRangeImagesFallback] = useState([
     {
-      src: "src/assets/images/Range1.jpg"
+      src: "src/assets/photos/fallback/gallery-1.png"
     },
     {
-      src: "src/assets/images/Range2.jpg"
+      src: "src/assets/photos/fallback/gallery-2.png"
     },
     {
-      src: "src/assets/images/Range3.jpg"
+      src: "src/assets/photos/fallback/gallery-3.png"
     },
     {
-      src: "src/assets/images/Range4.jpg"
+      src: "src/assets/photos/fallback/gallery-4.png"
     },
     {
-      src: "src/assets/images/Range5.jpg"
+      src: "src/assets/photos/fallback/gallery-5.png"
     },
     {
-      src: "src/assets/images/Range6.jpg"
+      src: "src/assets/photos/fallback/gallery-6.png"
     },
     {
-      src: "src/assets/images/Range7.jpg"
+      src: "src/assets/photos/fallback/gallery-7.png"
     },
     {
-      src: "src/assets/images/river-range.jpg"
+      src: "src/assets/photos/fallback/gallery-8.png"
     },
   ]);
 
@@ -318,12 +318,17 @@ function HomePage({ pageInert, setPageInert }) {
           </div>
           <div className="gallery__middle clamped">
             <picture className="image-container">
-              {/*  Mobile Image  */}
-              <source media="(max-width: 600px)" srcSet={rangeImagesLarge[galleryIndex].src} />
-              {/*  Desktop Image */}
-              <source media="(min-width: 601px)" srcSet={rangeImagesSmall[galleryIndex].src} />
+
+              {/*  <500   */}
+              <source media="(max-width: 31.25rem)" srcSet={rangeImagesSmall[galleryIndex].src} />
+              {/*  > 500  */}
+              <source media="(max-width: 50rem)" srcSet={rangeImagesMediumSmall[galleryIndex].src} />
+              {/*  > 800  */}
+              <source media="(max-width: 75rem)" srcSet={rangeImagesMediumLarge[galleryIndex].src} />
+              {/* >1200 */}
+              <source media="(min-width: 75.0625rem)" srcSet={rangeImagesLarge[galleryIndex].src} />
               {/*  Fallback Image  */}
-              <img aria-hidden="true" decoding="async" src={rangeImagesFallback[galleryIndex].src} alt={rangeImagesLarge[galleryIndex].alt} />
+              <img decoding="async" src={rangeImagesFallback[galleryIndex].src} alt={rangeImagesLarge[galleryIndex].alt} />
               {/* removed lazy loading since made weird issue when changed? */}
             </picture>
 

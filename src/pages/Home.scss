@@ -410,13 +410,16 @@ $bp-large: 75rem;
     justify-content: space-between;
     align-items: center;
 
-    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+
+
 
     .image-container {
       width: 65%;
-      height: 24rem;
       // background-color: red; // Temp
       position: relative;
+
+      height: 24rem;
 
       @media screen and (max-width: $bp-large) {
         height: 27rem;
@@ -424,6 +427,10 @@ $bp-large: 75rem;
 
       @media screen and (max-width: $bp-medium) {
         height: 24rem;
+      }
+
+      @media screen and (max-width: $bp-small) {
+        height: 16rem;
       }
 
       img {
@@ -453,10 +460,13 @@ $bp-large: 75rem;
       }
     }
 
+
+
     .image-text-container {
       display: flex;
       flex-direction: column;
       gap: 1rem;
+
     }
 
     .image-details {
@@ -469,12 +479,23 @@ $bp-large: 75rem;
       align-items: flex-end;
       justify-content: space-between;
 
+      height: 24rem;
+
+
       @media screen and (max-width: $bp-large) {
         width: 40%; // Temp
+        height: 27rem;
+      }
+
+      @media screen and (max-width: $bp-medium) {
+        height: unset;
       }
 
       .image-text {
         text-align: end;
+
+        max-height: 22.25rem;
+        overflow: scroll;
       }
 
       h3 {
@@ -493,6 +514,10 @@ $bp-large: 75rem;
         @media screen and (max-width: $bp-medium) {
           padding-bottom: 1.25rem;
         }
+
+        @media screen and (max-width: $bp-small) {
+          font-size: 1.835rem;
+        }
       }
 
       p {
@@ -500,7 +525,15 @@ $bp-large: 75rem;
         font-family: "BIZ UDPGothic", sans-serif;
         font-weight: 400;
         letter-spacing: 0.0625rem;
+
+
+        @media screen and (max-width: $bp-medium) {
+          line-height: 1.7;
+        }
+
         // text-align: end;
+
+
       }
 
       // group of buttons, move to bottom
