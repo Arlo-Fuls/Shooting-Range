@@ -8,7 +8,7 @@ function HomePage({ pageInert, setPageInert }) {
     setPageInert(false);
   }, []);
 
-  // UPDATE IMAGE ARRAYS FOR EDITED PHOTOS
+  // GALLERY 
   const [rangeImagesLarge, setRangeImagesLarge] = useState([
     {
       src: "src/assets/photos/large-screen/gallery-1.webp",
@@ -113,25 +113,25 @@ function HomePage({ pageInert, setPageInert }) {
   ]);
   const [rangeImagesSmall, setRangeImagesSmall] = useState([
     {
-      src: "src/assets/images/Range1.jpg"
+      src: "src/assets/photos/small-screen/gallery-1.webp"
     },
     {
-      src: "src/assets/images/Range2.jpg"
+      src: "src/assets/photos/small-screen/gallery-2.webp"
     },
     {
-      src: "src/assets/images/Range3.jpg"
+      src: "src/assets/photos/small-screen/gallery-3.webp"
     },
     {
-      src: "src/assets/images/Range4.jpg"
+      src: "src/assets/photos/small-screen/gallery-4.webp"
     },
     {
-      src: "src/assets/images/Range5.jpg"
+      src: "src/assets/photos/small-screen/gallery-5.webp"
     },
     {
-      src: "src/assets/images/Range6.jpg"
+      src: "src/assets/photos/small-screen/gallery-6.webp"
     },
     {
-      src: "src/assets/images/Range7.jpg"
+      src: "src/assets/photos/small-screen/gallery-7.webp"
     },
     {
       src: "src/assets/photos/small-screen/gallery-8.webp"
@@ -189,7 +189,6 @@ function HomePage({ pageInert, setPageInert }) {
 
   // FAQ ACCORDION TOGGLE
 
-  // one open initially, rest closed
   const [accordionStates, setAccordionStates] = useState([true, false, false, false, false, false, false, false, false, false]);
 
   const toggleAccordion = (id) => {
@@ -207,30 +206,6 @@ function HomePage({ pageInert, setPageInert }) {
 
   return (
     <>
-      {/* <header className="hero" inert={pageInert}> */}
-
-      {/* Replace h1 with svg */}
-      {/* <div className="hero__group">
-          <img className="hero__title" alt="Assegai Shooting Range" src="src\assets\SVGs\Assegai Shooting Range.svg" />
-          <button className="hero__button" onClick={executeScroll}>
-            Book a Session <img className="arrow" alt="" src="src\assets\SVGs\Arrow.svg" />
-          </button>
-        </div> */}
-
-      {/* Background image -- UPDATE WHEN HAVE EDITED PHOTOS */}
-      {/* <picture className="hero__bg-image"> */}
-      {/*  Mobile Image  */}
-      {/* <source media="(max-width: 600px)" srcSet="src/assets/clutter/Landing-Page.jpg" /> */}
-      {/*  Desktop Image */}
-      {/* <source media="(min-width: 601px)" srcSet="src/assets/clutter/Landing-Page.jpg" /> */}
-      {/*  Fallback Image  */}
-      {/* <img aria-hidden="true" decoding="async" src="src/assets/clutter/Landing-Page.jpg" alt="kitchen cabinets" width="1920" height="1280" /> */}
-      {/* </picture> */}
-
-      {/* Logo placed here as it will be animated outside of the flow */}
-      {/* <img className="hero__logo" alt="Buisness Logo" src="src\assets\SVGs\Logo.svg" /> */}
-      {/* </header> */}
-
       <main className={pageInert ? "home-main inert" : "home-main"}>
         <section className="pricing mainSection" >
           <Navbar setPageInert={setPageInert} />
