@@ -368,8 +368,8 @@ function HomePage({ pageInert, setPageInert }) {
               <div className="image-text">
                 <h3 className="image-title">{rangeImagesLarge[galleryIndex].head}</h3>
                 <div className="image-text-container">
-                  {rangeImagesLarge[galleryIndex]["text"].map((info) => (
-                    <p className="image-description">{info}</p>
+                  {rangeImagesLarge[galleryIndex]["text"].map((info, i) => (
+                    <p className="image-description" key={"description-" + i}>{info}</p>
                   ))}
                 </div>
               </div>

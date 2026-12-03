@@ -1,17 +1,3 @@
-# To Do
-
-<!-- OPTIMIZATION -->
-
-- Fix errors in web console (Each child in a list should have a unique "key" prop.)
-- Clean up css and main code, delete all commented sections if happy, check to make reusable classes.
-- Look at which fonts and images should be preloaded in head
-- Look at fallback fonts for flashing
-
-<!-- FINISHING TOUCHES -->
-- Check to add load in animation
-- Double check if design still matches the theme
-
-
 
 # TOGETHER
 <!-- STYLING -->
@@ -21,6 +7,15 @@
 
 <!-- INFORMATION -->
 - Check that all information in the main page is complete
+
+<!-- OPTIMIZATION -->
+- Clean up css and main code, delete all commented sections if happy, check to make reusable classes.
+- Look at which fonts and images should be preloaded in head
+- Look at fallback fonts for flashing
+
+<!-- FINISHING TOUCHES -->
+- Check if want to add load in animation
+- Double check if design still matches the theme
 
 
 # ARLO TO DO
