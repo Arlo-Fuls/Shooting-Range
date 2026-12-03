@@ -1239,6 +1239,8 @@ $bp-large: 75rem;
   justify-content: center;
   align-items: center;
 
+  color: var(--black);
+
   &__container {
     width: 70%;
     max-width: 41.25rem;
@@ -1256,6 +1258,11 @@ $bp-large: 75rem;
 
     padding-block-end: 1rem;
     border-bottom: 0.125rem solid var(--grey-very-light-2);
+
+    h2 {
+      font-size: 2.125rem;
+      color: black;
+    }
   }
 
   &__close-btn {
@@ -1267,6 +1274,42 @@ $bp-large: 75rem;
     padding: 0.5rem;
     background-color: transparent;
     cursor: pointer;
+  }
+
+  &__content {
+    width: 100%;
+    padding-inline-start: 1.5rem;
+    font-family: "Akshar", sans-serif;
+    font-size: 1.25rem;
+    letter-spacing: 0.0625rem;
+    line-height: 1.5;
+    padding-block-start: 1rem;
+
+    list-style-type: none;
+
+    li {
+      padding-block-start: 0.75rem;
+      padding-inline-start: 1rem;
+      position: relative;
+
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      &:before {
+        content: "\27A3";
+        font-size: 140%;
+
+        position: absolute;
+        left: -1.5rem;
+        top: 15%;
+      }
+    }
+  }
+
+  &__name {
+    font-weight: 500;
+    font-size: 1.325rem;
   }
 }
 

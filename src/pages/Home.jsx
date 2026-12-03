@@ -522,6 +522,21 @@ function HomePage({ pageInert, setPageInert }) {
               </button>
             </div>
 
+
+            <ul className="modal__content">
+              <li><span className="modal__name">KMP Training & Security: </span><a href="tel:+27735387035">073 538 7035</a></li>
+              <li><span className="modal__name">Platinum Shooter's: </span><a href="tel:+27716130845">071 613 0845</a></li>
+              <li><span className="modal__name">Golden Cat: </span><a href="tel:+27710920063">071 092 0063</a></li>
+              <li><span className="modal__name">Kukama Security Services: </span><a href="tel:+27716130845">071 613 0845</a></li>
+              <li><span className="modal__name">G4S: </span><a href="tel:+27636920786">063 692 0786</a></li>
+              <li><span className="modal__name">Bambanani Security & Projects: </span><a href="tel:+27718040140">071 804 0140</a></li>
+              <li><span className="modal__name">G627 Tactical Group: </span><a href="tel:+27712904187">071 290 4187</a></li>
+              <li><span className="modal__name">Outdoor Adventure Centre: </span><a href="tel:+27824546496">082 454 6496</a></li>
+              <li><span className="modal__name">Pase ATC: </span><a href="tel:+27837099727">083 709 9727</a></li>
+              <li><span className="modal__name">Bullzeye Training Academy: </span><a href="tel:+27825543445">082 554 3445</a></li>
+            </ul>
+
+
           </div>
         </dialog>
 
