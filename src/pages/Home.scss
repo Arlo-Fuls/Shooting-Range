@@ -895,7 +895,7 @@ $bp-large: 75rem;
     font-size: 1.35rem;
     margin-block: 2rem;
     padding: 1rem;
-    border-radius: none;
+    border-radius: 0;
 
     height: 4rem;
     // border: 0.125rem solid var(--white);
@@ -926,9 +926,11 @@ $bp-large: 75rem;
       border-bottom: 2rem solid transparent;
     }
 
-    &:hover {
+    &:hover,
+    &:focus {
       cursor: pointer;
       filter: drop-shadow(0.75rem 1rem var(--teal-darker));
+      // outline: none;
     }
 
     @media screen and (max-width: $bp-large) {
@@ -1244,7 +1246,7 @@ $bp-large: 75rem;
   &__container {
     width: 70%;
     max-width: 41.25rem;
-    min-height: 70vh;
+    height: 75vh;
     border-radius: 0.5rem;
     background-color: var(--white);
 
@@ -1308,7 +1310,7 @@ $bp-large: 75rem;
   &__content {
     width: 100%;
     height: 90%;
-    padding-inline-start: 1.5rem;
+    padding-inline: 1.5rem 0.5rem;
     font-family: "Akshar", sans-serif;
     font-size: 1.25rem;
     letter-spacing: 0.0625rem;

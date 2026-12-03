@@ -98,12 +98,19 @@ footer {
 
   a,
   a:visited,
-  a:active,
-  a:hover {
+  a:active {
     color: var(--white);
     text-decoration: none;
     display: block;
     text-align: center;
+
+    transition: color 0.15s ease;
+  }
+
+  a:hover,
+  a:focus {
+    color: var(--yellow);
+    outline: none;
   }
 }
 

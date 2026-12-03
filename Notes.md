@@ -1,26 +1,7 @@
 # To Do
 
-<!-- STYLING -->
-- Check if greener tint to the dark grey looks better
-- Check animation on accordion pannels
-- Finalize hover, focus, and active states
-
-<!-- INFORMATION -->
-- Check that all information in the main page is complete
-- check FAQ info
-
-<!-- ADD OR FIX CONTENT -->
-- Fix FAQ Assegai stretching
-- Fix FAQ :after breakpoints
-
-<!-- ACCESSIBILITY -->
-- Check all alt text for images
-- Check section linking met aria
-- Check if should aria-hide content when inert as well
-
 <!-- OPTIMIZATION -->
 
-- Check Deprecation Warning in vs code console
 - Fix errors in web console (Each child in a list should have a unique "key" prop.)
 - Clean up css and main code, delete all commented sections if happy, check to make reusable classes.
 - Look at which fonts and images should be preloaded in head
@@ -32,12 +13,14 @@
 
 
 
-# ANKIA PLAN OF ACTION
+# TOGETHER
+<!-- STYLING -->
+- Check if greener tint to the dark grey looks better
+- Check animation on accordion pannels
+- Finalize hover, focus, and active states
 
-
-STEP 2 - TRAINERS:
-- Add button and modal to trainers, simple modal with names of trainers and their contact details
-
+<!-- INFORMATION -->
+- Check that all information in the main page is complete
 
 
 # ARLO TO DO
@@ -45,9 +28,9 @@ STEP 2 - TRAINERS:
 - Check if range guide should use aria-atomic for changing sections
 - Kyk hoe om router te stel dat dit op scroll na die bokant van die page as dit change
 - Media queries for other pages
-- Double check accessibility soos gaan
-- Double check of enige alt text gemis het
-- Add jump to top button for small screens
+- Double check accessibility soos gaan, including aria-hidden, aria-label, alt text, etc
+- Add jump to top button for small screens (maybe)
+- Double check if should aria-hide content when inert as well
 
 
 
