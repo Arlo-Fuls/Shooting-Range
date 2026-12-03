@@ -1,4 +1,3 @@
-
 # TOGETHER
 <!-- STYLING -->
 - Check if greener tint to the dark grey looks better
