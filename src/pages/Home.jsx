@@ -207,12 +207,12 @@ function HomePage({ pageInert, setPageInert }) {
   return (
     <>
       <main className={pageInert ? "home-main inert" : "home-main"}>
-        <section className="pricing mainSection" >
+        <section className="pricing mainSection" aria-labelledby="home-welcome">
           <Navbar setPageInert={setPageInert} />
 
           <div className="pricing__top clamped" inert={pageInert}>
             <div className="pricing__text">
-              <h2 className="funky">
+              <h2 className="funky" id="home-welcome">
                 Welcome to <br /> Assegai Shooting Range
               </h2>
               <p>This family-run shooting range has been operating since 2008. We have 7 open-air ranges available for both training purposes and personal shooting, ranging between 25m and 100m. </p>
@@ -286,9 +286,9 @@ function HomePage({ pageInert, setPageInert }) {
         </section>
 
         {/* Image Gallery */}
-        <section className="gallery mainSection" inert={pageInert}>
+        <section className="gallery mainSection" inert={pageInert} aria-labelledby="home-gallery">
           <div className="gallery__top clamped">
-            <h2 className="red-heading">GALLERY</h2>
+            <h2 className="red-heading" id="home-gallery">GALLERY</h2>
             <p className="large-heading">Take a look at the ranges</p>
           </div>
           <div className="gallery__middle clamped">
@@ -334,10 +334,10 @@ function HomePage({ pageInert, setPageInert }) {
         </section>
 
         {/* Contact Us */}
-        <section className="contact mainSection" inert={pageInert}>
+        <section className="contact mainSection" inert={pageInert} aria-labelledby="home-contact">
           <div className="contact__container clamped-wider">
             <div className="contact__intro">
-              <h2 className="red-heading">CONTACT US</h2>
+              <h2 className="red-heading" id="home-contact">CONTACT US</h2>
               <p className="large-heading">Ready to get started?</p>
               <p className="large-heading">Book a session today!</p>
             </div>
@@ -346,7 +346,7 @@ function HomePage({ pageInert, setPageInert }) {
               {/* Tel */}
               <div className="contact__card">
                 <div className="contact__image-container">
-                  <img aria-hidden="true" src="src/assets/photos/svgs/contact-phone.svg" alt="" />
+                  <img loading="lazy" src="src/assets/photos/svgs/contact-phone.svg" alt="" aria-label="Cellphone" />
                 </div>
                 <p>
                   <a href="tel:+27695810030">(+27)69 581 0030</a>
@@ -356,7 +356,7 @@ function HomePage({ pageInert, setPageInert }) {
               {/* Mail */}
               <div className="contact__card">
                 <div className="contact__image-container">
-                  <img aria-hidden="true" src="src/assets/photos/svgs/contact-mail.svg" alt="" />
+                  <img loading="lazy" src="src/assets/photos/svgs/contact-mail.svg" alt="" aria-label="Mail" />
                 </div>
                 <p>
                   <a href="mailto:assegaishootingrange@gmail.com">assegaishootingrange@gmail.com</a>
@@ -366,7 +366,7 @@ function HomePage({ pageInert, setPageInert }) {
               {/* Location */}
               <div className="contact__card">
                 <div className="contact__image-container">
-                  <img aria-hidden="true" src="src/assets/photos/svgs/contact-location.svg" alt="" />
+                  <img loading="lazy" src="src/assets/photos/svgs/contact-location.svg" alt="" aria-label="Address" />
                 </div>
                 <p>
                   <a href="https://maps.app.goo.gl/mheG3HnStRzCzQTG9" target="_blank">
@@ -389,12 +389,12 @@ function HomePage({ pageInert, setPageInert }) {
         </section>
 
         {/* Trainers */}
-        <section className="trainers mainSection" inert={pageInert}>
+        <section className="trainers mainSection" inert={pageInert} aria-labelledby="home-trainers">
           <img className="trainers__image--branch" src="src/assets/photos/svgs/trainers-branch.svg" alt="" loading="lazy" aria-hidden="true" />
           <div className="trainers__container clamped">
             <div className="trainers__header ">
               <div className="trainers__title">
-                <h2 className="red-heading">TRAINERS</h2>
+                <h2 className="red-heading" id="home-trainers">TRAINERS</h2>
                 <p className="large-heading headerText">Meet Some of Our Partnered Trainers</p>
                 <p>We are honoured to have offered ourselves as a training facility for a wide variety of profesional training groups over the years. These trainers have had a strong hand in shaping the Assegai Shooting Range into what it is today. </p>
               </div>
@@ -453,12 +453,12 @@ function HomePage({ pageInert, setPageInert }) {
         </section>
 
         {/* FAQ */}
-        <section className="faq mainSection" inert={pageInert}>
+        <section className="faq mainSection" inert={pageInert} aria-labelledby="home-faq">
           <div className="faq__container clamped">
             <div className="faq__right">
               <div className="faq__head">
                 <h2 className="red-heading">FAQ</h2>
-                <p className="large-heading">Frequently Asked Questions</p>
+                <p className="large-heading" id="home-faq">Frequently Asked Questions</p>
               </div>
 
               {/* 5 of the 9 questions */}
@@ -571,7 +571,7 @@ function HomePage({ pageInert, setPageInert }) {
             </div>
 
             {/* Assegai image */}
-            <img className="faq__assegai" src="src/assets/photos/svgs/faq-assegai.svg" alt="" />
+            <img className="faq__assegai" src="src/assets/photos/svgs/faq-assegai.svg" alt="" aria-hidden="true" loading="lazy" />
 
             <div className="faq__left">
               {/* 4 of the 9 questions */}

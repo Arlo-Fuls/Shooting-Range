@@ -120,7 +120,7 @@ function Navbar({ setPageInert }) {
         </button>
 
         <div className="navMain__header">
-          <img className="logo" alt="Buisness Logo" src="src/assets/photos/svgs/logo-v2.svg" aria-hidden="true" />
+          <img className="logo" alt="Buisness Logo" src="src/assets/photos/svgs/logo-v3.svg" aria-hidden="true" />
           <h1>Assegai Shooting Range</h1>
         </div>
 
