@@ -216,13 +216,17 @@ function HomePage({ pageInert, setPageInert }) {
     if (isOpen) {
       if (dialog && !dialog.open) {
         dialog.showModal();
+        setPageInert(true);
       }
     } else {
       dialog.close();
+      setPageInert(false);
     }
 
     return () => {
       dialog.close();
+      setPageInert(false);
+
     };
   }, [isOpen]);
 
