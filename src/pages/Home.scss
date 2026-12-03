@@ -1435,7 +1435,7 @@ $bp-large: 75rem;
     }
 
     @media screen and (max-width: $bp-medium) {
-      grid-template-columns: 6% auto;
+      grid-template-columns: 8% auto;
       grid-template-rows: auto auto;
       grid-template-areas:
         "icon right"
@@ -1496,23 +1496,10 @@ $bp-large: 75rem;
     }
   }
 
-  // &__assegai {
-  //   // Should hide on small screens
-  //   // Check that size caps work correctly
-  //   // Will probably not be reliable, especially when an faq element is open
-  //   // position: absolute;
-  //   // width: 3%;
-  //   // max-height: 80%;
-  //   // top: 50%;
-  //   // left: 50%;
-  //   // transform: translate(-50%, -50%);
-
-  //   // align-self: center;
-  // }
 
   &__assegai {
     @media screen and (max-width: $bp-medium) {
-      height: 60%;
+      height: 90%;
       width: 100%;
     }
 

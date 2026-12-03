@@ -303,8 +303,7 @@ function HomePage({ pageInert, setPageInert }) {
               {/* >1200 */}
               <source media="(min-width: 75.0625rem)" srcSet={rangeImagesLarge[galleryIndex].src} />
               {/*  Fallback Image  */}
-              <img decoding="async" src={rangeImagesFallback[galleryIndex].src} alt={rangeImagesLarge[galleryIndex].alt} />
-              {/* removed lazy loading since made weird issue when changed? */}
+              <img decoding="async" loading="lazy" src={rangeImagesFallback[galleryIndex].src} alt={rangeImagesLarge[galleryIndex].alt} />
             </picture>
 
             <div className="image-details">
@@ -477,7 +476,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">I'm getting lost on my way to the range, where should I turn off?</span>
-                      <img src={accordionStates[0] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[0] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-1" aria-labelledby="accordion-header-1" aria-hidden={!accordionStates[0]} hidden={!accordionStates[0]}>
@@ -498,7 +497,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">Can I just head down to the range when I arrive?</span>
-                      <img src={accordionStates[1] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[1] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-2" aria-labelledby="accordion-header-2" aria-hidden={!accordionStates[1]} hidden={!accordionStates[1]}>
@@ -519,7 +518,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">How and when do I pay?</span>
-                      <img src={accordionStates[2] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[2] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-3" aria-labelledby="accordion-header-3" aria-hidden={!accordionStates[2]} hidden={!accordionStates[2]}>
@@ -540,7 +539,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">I want to bring a training group to the range, can you provide an MOU?</span>
-                      <img src={accordionStates[3] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[3] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-4" aria-labelledby="accordion-header-4" aria-hidden={!accordionStates[3]} hidden={!accordionStates[3]}>
@@ -561,7 +560,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">Is the range accredited?</span>
-                      <img src={accordionStates[4] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[4] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-5" aria-labelledby="accordion-header-5" aria-hidden={!accordionStates[4]} hidden={!accordionStates[4]}>
@@ -572,7 +571,7 @@ function HomePage({ pageInert, setPageInert }) {
             </div>
 
             {/* Assegai image */}
-            <img className="faq__assegai" src="src\assets\SVGs\Assegai.svg" alt="" />
+            <img className="faq__assegai" src="src/assets/photos/svgs/faq-assegai.svg" alt="" />
 
             <div className="faq__left">
               {/* 4 of the 9 questions */}
@@ -590,7 +589,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">I don't have my own weapons and / or ammunition. Can you provide them?</span>
-                      <img src={accordionStates[5] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[5] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-6" aria-labelledby="accordion-header-6" aria-hidden={!accordionStates[5]} hidden={!accordionStates[5]}>
@@ -611,7 +610,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">Are children allowed on the range?</span>
-                      <img src={accordionStates[6] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[6] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-7" aria-labelledby="accordion-header-7" aria-hidden={!accordionStates[6]} hidden={!accordionStates[6]}>
@@ -632,7 +631,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">What types of ranges do you offer? Are there any weapons that are not allowed to be used on the range?</span>
-                      <img src={accordionStates[7] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[7] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-8" aria-labelledby="accordion-header-8" aria-hidden={!accordionStates[7]} hidden={!accordionStates[7]}>
@@ -653,7 +652,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">What amenities are available on the range?</span>
-                      <img src={accordionStates[8] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[8] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-9" aria-labelledby="accordion-header-9" aria-hidden={!accordionStates[8]} hidden={!accordionStates[8]}>
@@ -674,7 +673,7 @@ function HomePage({ pageInert, setPageInert }) {
                       }}
                     >
                       <span className="button__text">Are you open over the December festive season?</span>
-                      <img src={accordionStates[9] ? "src/assets/SVGs/Minus.svg" : "src/assets/SVGs/Plus.svg"} alt="" />
+                      <img src={accordionStates[9] ? "src/assets/photos/svgs/faq-minus.svg" : "src/assets/photos/svgs/faq-plus.svg"} alt="" />
                     </button>
                   </h3>
                   <div className="accordion__panel" id="accordion-panel-10" aria-labelledby="accordion-header-10" aria-hidden={!accordionStates[9]} hidden={!accordionStates[9]}>
@@ -684,12 +683,16 @@ function HomePage({ pageInert, setPageInert }) {
               </div>
 
               <picture className="faq__image">
-                {/*  Mobile Image  */}
-                <source media="(max-width: 600px)" srcSet="src/assets/clutter/Baan7-Braai-area.jpg" />
-                {/*  Desktop Image */}
-                <source media="(min-width: 601px)" srcSet="src/assets/clutter/Baan7-Braai-area.jpg" />
+                {/*  <500   */}
+                <source media="(max-width: 31.25rem)" srcSet="src/assets/photos/small-screen/faq-1.webp" />
+                {/*  > 500  */}
+                <source media="(max-width: 50rem)" srcSet="src/assets/photos/medium-small-screen/faq-1.webp" />
+                {/*  > 800  */}
+                <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/faq-1.webp" />
+                {/* >1200 */}
+                <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/faq-1.webp" />
                 {/*  Fallback Image  */}
-                <img aria-hidden="true" decoding="async" loading="lazy" src="src/assets/clutter/Baan7-Braai-area.jpg" alt="A Braai Area with cement-filled trees as chairs on Range 7." />
+                <img decoding="async" loading="lazy" src="src/assets/photos/fallback/faq-1.png" alt="A braai area on range 7 with cement-filled tires as seating." aria-hidden="true" />
               </picture>
             </div>
           </div>
