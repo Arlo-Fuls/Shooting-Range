@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router";
 import Navbar from "../components/Navbar.jsx";
 import "./Home.scss";
@@ -204,6 +204,60 @@ function HomePage({ pageInert, setPageInert }) {
     }
   };
 
+
+  // DIALOG
+  const dialogRef = useRef(null);
+  const [isOpen, setIsOpen] = useState(false);
+
+  // Toggle modal state
+  useEffect(() => {
+    const dialog = dialogRef.current;
+
+    if (isOpen) {
+      if (dialog && !dialog.open) {
+        dialog.showModal();
+      }
+    } else {
+      dialog.close();
+    }
+
+    return () => {
+      dialog.close();
+    };
+  }, [isOpen]);
+
+
+  // Close events
+  useEffect(() => {
+    const dialog = dialogRef.current;
+
+    /** function that runs when we intercept a close event */
+    function handleClose(event) {
+
+      event.preventDefault();
+      event.stopPropagation();
+
+      setIsOpen(false);
+
+
+    }
+
+    /** function that runs when the user presses the Escape key when the Modal is open */
+    function closeOnEscape(event) {
+      if (event.code === "Escape") {
+        handleClose(event);
+      }
+    }
+
+    // we add a keydown event listener to intercept the Escape key press
+    dialog.addEventListener("keydown", closeOnEscape);
+
+    // our clean up function removes the event listeners to prevent memory leaks
+    return () => {
+      dialog.removeEventListener("keydown", closeOnEscape);
+    };
+  }, [setIsOpen]);
+
   return (
     <>
       <main className={pageInert ? "home-main inert" : "home-main"}>
@@ -399,7 +453,7 @@ function HomePage({ pageInert, setPageInert }) {
                 <p>We are honoured to have offered ourselves as a training facility for a wide variety of profesional training groups over the years. These trainers have had a strong hand in shaping the Assegai Shooting Range into what it is today. </p>
               </div>
 
-              <button className="trainers__btn">See Trainer Details</button>
+              <button className="trainers__btn" onClick={() => setIsOpen(true)}>See Trainer Details</button>
 
               <picture className="trainers__image">
                 {/*  <500   */}
@@ -451,6 +505,25 @@ function HomePage({ pageInert, setPageInert }) {
             </div>
           </div>
         </section>
+
+        <dialog className={isOpen ? 'modal dismiss' : "hidden"} ref={dialogRef} aria-hidden={!isOpen} inert={!isOpen}
+          onClick={(event) => {
+            if (event.target.classList.contains("dismiss")) {
+              setIsOpen(false);
+            }
+          }
+          }>
+          <div className='modal__container'>
+            <div className="modal__head">
+              <h2 className="large-heading">Trainer Info</h2>
+              <button onClick={() => setIsOpen(false)} className='modal__close-btn dismiss'>
+                <p className='sr-only'>Close</p>
+                <img src="src/assets/photos/svgs/menu-close-1.svg" alt="" />
+              </button>
+            </div>
+
+          </div>
+        </dialog>
 
         {/* FAQ */}
         <section className="faq mainSection" inert={pageInert} aria-labelledby="home-faq">
