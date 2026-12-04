@@ -69,7 +69,7 @@ function RulesPage({ pageInert, setPageInert }) {
               {/* >1200 */}
               <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/rules-1.webp" />
               {/*  Fallback Image  */}
-              <img decoding="async" loading="lazy" src="src/assets/photos/fallback/rules-1.png" alt="A red, open air trailer situated on the range for shelter from the sun or rain." />
+              <img decoding="async" loading="lazy" src="src/assets/photos/fallback/rules-1.png" alt="Trees on range 4 with stacked tires on the right." />
             </picture>
 
             <div className="rules__text">
