@@ -248,6 +248,20 @@ function LocationPage({ pageInert, setPageInert }) {
             <h4 className="large-heading">
               Your Office Checklist
             </h4>
+
+            <picture className="rangeGuide--3__clutter">
+              {/*  <500   */}
+              <source media="(max-width: 31.25rem)" srcSet="src/assets/photos/large-screen/roadmap-3-clutter.webp" />
+              {/*  > 500  */}
+              <source media="(max-width: 50rem)" srcSet="src/assets/photos/large-screen/roadmap-3-clutter.webp" />
+              {/*  > 800  */}
+              <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-3-clutter.webp" />
+              {/* >1200 */}
+              <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-3-clutter.webp" />
+              {/*  Fallback Image  */}
+              <img decoding="async" loading="lazy" src="src/assets/photos/fallback/roadmap-3-clutter.png" alt="Bullets arranged artfully on a table on the range." aria-hidden="true" />
+            </picture>
+
             {/* <div className="page-divider--smaller"></div> */}
             <div className="rangeGuide--3__item-container">
               <p><span>&#x1F7B6;</span> Complete the indemnity form</p>

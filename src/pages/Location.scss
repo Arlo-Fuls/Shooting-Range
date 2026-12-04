@@ -523,34 +523,58 @@ $bp-large: 75rem;
 
   &__middle {
 
-    width: 100%;
+    width: 70%;
     padding-block: 2rem;
 
-    h4 {
-      text-align: center;
-      font-size: 2.25rem;
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-rows: auto auto;
+    column-gap: 1rem;
 
-      padding-bottom: 1.75rem;
+    grid-template-areas: "title im"
+      "content im";
+
+    h4 {
+      // width: 50%;
+      // text-align: center;
+      // justify-self: end;
+      // font-size: 2.25rem;
+
+      font-size: 2.75rem;
+
+      padding-block: 1.75rem 0;
+
+      grid-area: title;
+
+      border-bottom: 0.75rem solid var(--green);
+      // border-left: 1rem solid var(--green);
+    }
+  }
+
+  &__clutter {
+    grid-area: im;
+
+    width: 100%;
+    max-width: 25rem;
+
+    justify-self: center;
+    align-self: center;
+
+    img {
+      width: 100%;
     }
   }
 
   &__item-container {
-
-    width: 65%;
+    grid-area: content;
+    width: 100%;
     margin-inline: auto;
+    padding-block: 3rem 0;
 
-    padding: 2rem 1rem;
-
-    display: grid;
-    grid-template-columns: 50% 50%;
-    grid-template-rows: auto auto;
-    gap: 1rem 4rem;
-
-    border-top: 0.25rem solid var(--green);
-    border-bottom: 0.25rem solid var(--green);
-
-    // justify-items: center;
-    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    justify-content: start;
 
     p {
       font-family: "Akshar", sans-serif;
