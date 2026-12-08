@@ -789,6 +789,10 @@ $bp-large: 75rem;
 
       grid-template-areas:
         "im1 im2";
+
+      @media screen and (max-width: $bp-large) {
+        grid-template-columns: 4fr 6fr;
+      }
     }
 
     &--container-4 {

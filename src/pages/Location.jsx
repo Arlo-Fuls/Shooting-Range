@@ -46,49 +46,46 @@ function LocationPage({ pageInert, setPageInert }) {
       alt: "A shorter range with two orange bins to use as tables. The images is framed by two trees."
     },
     {
-      src: "src/assets/photos/fallback/roadmap-4-image-12.png",
-      alt: "A long and narrow range with a single table and 5 posts for targets visible in the distance."
-    },
-    {
-      src: "src/assets/photos/fallback/roadmap-4-image-3.png",
-      alt: "The interior of the container on Range 1. There are tables and signs around the container, and a tree is visible at the center of the image."
-    },
-    {
-      src: "src/assets/photos/fallback/roadmap-4-image-4.png",
-      alt: "A long open-aired range with 5 visible tables for shooters to stand."
-    },
-    {
-      src: "src/assets/photos/fallback/roadmap-4-image-5.png",
+      src: "src/assets/photos/fallback/roadmap-4-image-2.png",
       alt: "A large tree casting shadow on Range 4 with tires stacked to form a wall next to it."
     },
     {
-      src: "src/assets/photos/fallback/roadmap-4-image-6.png",
-      alt: "A dried up river bed with trees and foliage."
-    },
-    {
-      src: "src/assets/photos/fallback/roadmap-4-image-7.png",
-      alt: "A rusted, old-timey trailer under a tree outside of the office."
-    },
-    {
-      src: "src/assets/photos/fallback/roadmap-4-image-8.png",
-      alt: "A longer range with a single table. There is a large tree providing shelter next to the table."
-    },
-    {
-      src: "src/assets/photos/fallback/roadmap-4-image-9.png",
+      src: "src/assets/photos/fallback/roadmap-4-image-3.png",
       alt: "A red trailer that is situated on the range, often used for seating or for shelter from the rain."
     },
     {
-      src: "src/assets/photos/fallback/roadmap-4-image-10.png",
+      src: "src/assets/photos/fallback/roadmap-4-image-4.png",
+      alt: "A long and narrow range with a single table and 5 posts for targets visible in the distance."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-5.png",
       alt: "A braai area situated on Range 7. The seating is made from tires filled with cement and there are trees that provide shade. There is one braai station visible in the foreground."
     },
     {
-      src: "src/assets/photos/fallback/roadmap-4-image-11.png",
+      src: "src/assets/photos/fallback/roadmap-4-image-6.png",
+      alt: "The interior of the container on Range 1. There are tables and signs around the container, and a tree is visible at the center of the image."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-7.png",
+      alt: "A long open-aired range with a visible table for shooters to stand."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-8.png",
       alt: "A wide range with 10 posts for targets. The section has some shelter to protect from the sun, and there is an additional sheltered section with seating for bigger groups."
     },
     {
-      src: "src/assets/photos/fallback/roadmap-4-image-2.png",
+      src: "src/assets/photos/fallback/roadmap-4-image-9.png",
+      alt: "A longer range with a single table. There is a large tree providing shelter next to the table."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-10.png",
+      alt: "A rusted, old-timey trailer under a tree outside of the office."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-11.png",
       alt: "A wider range with 9 posts for targets visible behind 3 orange bins. The background of the image is covered by a mountain."
     },
+
   ]);
 
   const [galleryImagesSmall, setGalleryImagesSmall] = useState([
@@ -96,7 +93,7 @@ function LocationPage({ pageInert, setPageInert }) {
       src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-12.webp"
+      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
     },
     {
       src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
@@ -124,9 +121,6 @@ function LocationPage({ pageInert, setPageInert }) {
     },
     {
       src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
     },
   ]);
 
@@ -135,7 +129,7 @@ function LocationPage({ pageInert, setPageInert }) {
       src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-12.webp"
+      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
     },
     {
       src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
@@ -164,9 +158,6 @@ function LocationPage({ pageInert, setPageInert }) {
     {
       src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
     },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
-    },
   ]);
 
 
@@ -174,7 +165,7 @@ function LocationPage({ pageInert, setPageInert }) {
 
   const nextGalleryImage = () => {
     if (screenSizeSmall) {
-      if (gallerySmallIndex < 11) {
+      if (gallerySmallIndex < 10) {
         const temp = gallerySmallIndex + 1;
         setGallerySmallIndex(temp);
       } else {
@@ -200,7 +191,7 @@ function LocationPage({ pageInert, setPageInert }) {
         const temp = gallerySmallIndex - 1;
         setGallerySmallIndex(temp);
       } else {
-        const temp = 11;
+        const temp = 10;
         setGallerySmallIndex(temp);
       }
     }
@@ -538,7 +529,7 @@ function LocationPage({ pageInert, setPageInert }) {
                 {galleryLargeIndex == 0 && <div className="bento__large--container-1">
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-1.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-1.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-1.webp" />
                     {/*  Fallback Image  */}
@@ -547,93 +538,93 @@ function LocationPage({ pageInert, setPageInert }) {
 
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-2.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-2.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-2.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-2.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-2.png" alt="A large tree casting shadow on Range 4 with tires stacked to form a wall next to it." />
                   </picture>
 
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-3.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-3.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-3.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-3.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-3.png" alt="A red trailer that is situated on the range, often used for seating or for shelter from the rain." />
                   </picture>
                 </div>}
 
                 {galleryLargeIndex == 1 && <div className="bento__large--container-2">
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-4.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-4.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-4.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-4.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-4.png" alt="A long and narrow range with a single table and 5 posts for targets visible in the distance." />
                   </picture>
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-5.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-5.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-5.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-5.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-5.png" alt="A braai area situated on Range 7. The seating is made from tires filled with cement and there are trees that provide shade. There is one braai station visible in the foreground." />
                   </picture>
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-6.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-6.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-6.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-6.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-6.png" alt="The interior of the container on Range 1. There are tables and signs around the container, and a tree is visible at the center of the image." />
                   </picture>
                 </div>}
 
                 {galleryLargeIndex == 2 && <div className="bento__large--container-3">
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-7.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-7.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-7.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-7.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-7.png" alt="A long open-aired range with a visible tables for shooters to stand." />
                   </picture>
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-8.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-8.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-8.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-8.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-8.png" alt="A wide range with 10 posts for targets. The section has some shelter to protect from the sun, and there is an additional sheltered section with seating for bigger groups." />
                   </picture>
                 </div>}
 
                 {galleryLargeIndex == 3 && <div className="bento__large--container-4">
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-9.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-9.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-9.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-9.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-9.png" alt="A longer range with a single table. There is a large tree providing shelter next to the table." />
                   </picture>
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-10.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-10.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-10.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-10.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-10.png" alt="A rusted, old-timey trailer under a tree outside of the office." />
                   </picture>
                   <picture className="tile">
                     {/*  > 800  */}
-                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-11.webp" />
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/medium-large-screen/roadmap-4-image-11.webp" />
                     {/* >1200 */}
                     <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-11.webp" />
                     {/*  Fallback Image  */}
-                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-11.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-11.png" alt="A wider range with 9 posts for targets visible behind 3 orange bins. The background of the image is covered by a mountain." />
                   </picture>
                 </div>}
 
