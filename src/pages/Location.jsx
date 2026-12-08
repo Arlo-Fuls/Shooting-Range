@@ -32,6 +32,252 @@ function LocationPage({ pageInert, setPageInert }) {
     };
   });
 
+  // GalleryIndexes
+
+  const [gallerySmallIndex, setGallerySmallIndex] = useState(0);
+  const [galleryLargeIndex, setGalleryLargeIndex] = useState(0);
+
+  // Image Arrays
+
+
+  const [galleryImagesFallback, setGalleryImagesFallback] = useState([
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-1.png",
+      alt: "A shorter range with two orange bins to use as tables. The images is framed by two trees."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-12.png",
+      alt: "A long and narrow range with a single table and 5 posts for targets visible in the distance."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-3.png",
+      alt: "The interior of the container on Range 1. There are tables and signs around the container, and a tree is visible at the center of the image."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-4.png",
+      alt: "A long open-aired range with 5 visible tables for shooters to stand."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-5.png",
+      alt: "A large tree casting shadow on Range 4 with tires stacked to form a wall next to it."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-6.png",
+      alt: "A dried up river bed with trees and foliage."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-7.png",
+      alt: "A rusted, old-timey trailer under a tree outside of the office."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-8.png",
+      alt: "A longer range with a single table. There is a large tree providing shelter next to the table."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-9.png",
+      alt: "A red trailer that is situated on the range, often used for seating or for shelter from the rain."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-10.png",
+      alt: "A braai area situated on Range 7. The seating is made from tires filled with cement and there are trees that provide shade. There is one braai station visible in the foreground."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-11.png",
+      alt: "A wide range with 10 posts for targets. The section has some shelter to protect from the sun, and there is an additional sheltered section with seating for bigger groups."
+    },
+    {
+      src: "src/assets/photos/fallback/roadmap-4-image-2.png",
+      alt: "A wider range with 9 posts for targets visible behind 3 orange bins. The background of the image is covered by a mountain."
+    },
+  ]);
+
+  const [galleryImagesSmall, setGalleryImagesSmall] = useState([
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-12.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-4.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-5.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-6.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-7.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-8.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-9.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-10.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
+    },
+  ]);
+
+  const [galleryImagesMedSmall, setGalleryImagesMedSmall] = useState([
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-12.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-4.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-5.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-6.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-7.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-8.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-9.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-10.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
+    },
+  ]);
+
+  const [galleryImagesMedLarge, setGalleryImagesMedLarge] = useState([
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-12.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-4.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-5.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-6.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-7.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-8.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-9.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-10.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
+    },
+  ]);
+
+  const [galleryImagesLarge, setGalleryImagesLarge] = useState([
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-12.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-4.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-5.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-6.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-7.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-8.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-9.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-10.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
+    },
+    {
+      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
+    },
+  ]);
+
+
+
+  // Gallery Buttons
+
+  const nextGalleryImage = () => {
+    if (screenSizeSmall) {
+      if (gallerySmallIndex < 11) {
+        const temp = gallerySmallIndex + 1;
+        setGallerySmallIndex(temp);
+      } else {
+        const temp = 0;
+        setGallerySmallIndex(temp);
+      }
+    }
+
+    // add else for big screens
+  }
+
+  const prevGalleryImage = () => {
+    if (screenSizeSmall) {
+      if (gallerySmallIndex > 0) {
+        const temp = gallerySmallIndex - 1;
+        setGallerySmallIndex(temp);
+      } else {
+        const temp = 11;
+        setGallerySmallIndex(temp);
+      }
+    }
+    // add else for big screens
+  };
+
   return (
     <>
       <main className={pageInert ? "location-main inert" : "location-main"}>
@@ -336,9 +582,17 @@ function LocationPage({ pageInert, setPageInert }) {
           </div>
 
           <div className="rangeGuide--4__bottom">
-            <button className="bento__button">&lt;</button>
+            <button className="bento__button" onClick={prevGalleryImage}>&lt;</button>
             <div className="bento__container">
               {screenSizeSmall && <div className="bento__small">
+                <picture className="bento__small--img">
+                  {/*  <500   */}
+                  <source media="(max-width: 31.25rem)" srcSet={galleryImagesSmall[gallerySmallIndex].src} />
+                  {/*  > 500  */}
+                  <source media="(max-width: 50rem)" srcSet={galleryImagesMedSmall[gallerySmallIndex].src} />
+                  {/*  Fallback Image  */}
+                  <img decoding="async" loading="lazy" src={galleryImagesFallback[gallerySmallIndex].src} alt={galleryImagesFallback[gallerySmallIndex].alt} />
+                </picture>
               </div>
               }
 
@@ -346,7 +600,7 @@ function LocationPage({ pageInert, setPageInert }) {
               </div>
               }
             </div>
-            <button className="bento__button">&gt;</button>
+            <button className="bento__button" onClick={nextGalleryImage}>&gt;</button>
           </div>
 
 

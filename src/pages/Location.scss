@@ -719,11 +719,36 @@ $bp-large: 75rem;
     }
 
     @media screen and (max-width: $bp-small) {
-      width: 3rem;
-      height: 3rem;
+      // width: 3rem;
+      // height: 3rem;
 
       top: unset;
       bottom: 0;
     }
+  }
+
+  &__small {
+    width: 100%;
+    height: 100%;
+
+    &--img {
+      width: 100%;
+      height: 100%;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+  }
+
+  &__large {
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+
   }
 }
