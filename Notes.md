@@ -19,8 +19,6 @@
 
 # ARLO TO DO
 
-- Revisit saam eers design: einde van rules, slant by bento gallery, office design, about us design
-
 - Check if range guide should use aria-atomic for changing sections
 - Kyk hoe om router te stel dat dit op scroll na die bokant van die page as dit change
 - Media queries for other pages
