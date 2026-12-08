@@ -691,6 +691,10 @@ $bp-large: 75rem;
     @media screen and (max-width: $bp-medium) {
       width: 90%;
     }
+
+    @media screen and (max-width: $bp-small) {
+      height: 60vh;
+    }
   }
 
   &__button {
@@ -725,7 +729,7 @@ $bp-large: 75rem;
       // height: 3rem;
 
       top: unset;
-      bottom: 0;
+      bottom: 2%;
     }
   }
 
