@@ -667,4 +667,36 @@ $bp-large: 75rem;
     }
   }
 
+  &__bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    width: 100%;
+  }
+}
+
+.bento {
+
+  &__container {
+    width: 60%;
+    height: 60vh;
+    background-color: blue;
+  }
+
+  &__button {
+    width: 4rem;
+    height: 4rem;
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    border-radius: 50%;
+    border: 0.125rem solid var(--black-opacity-lower-2);
+    background-color: var(--white);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--black);
+  }
 }

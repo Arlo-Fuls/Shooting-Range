@@ -311,7 +311,13 @@ function LocationPage({ pageInert, setPageInert }) {
             <p>Head down to your designated range and have fun!</p>
           </div>
 
+          <div className="rangeGuide--4__bottom">
+            <button className="bento__button">&lt;</button>
+            <div className="bento__container">
 
+            </div>
+            <button className="bento__button">&gt;</button>
+          </div>
 
 
           <div className="rangeGuide__sectionEnd clamped">
