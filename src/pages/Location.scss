@@ -681,13 +681,13 @@ $bp-large: 75rem;
 .bento {
 
   &__container {
-    width: 60%;
+    width: 70%;
+    max-width: 62.5rem;
     height: 60vh;
     background-color: blue;
 
     @media screen and (max-width: $bp-medium) {
       width: 90%;
-
     }
   }
 

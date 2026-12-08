@@ -10,6 +10,28 @@ function LocationPage({ pageInert, setPageInert }) {
 
   const [sectionIndex, setSectionIndex] = useState(0);
 
+  // Screen size watcher
+
+  const [screenSizeSmall, setScreenSizeSmall] = useState(false);
+
+  useEffect(() => {
+    // set initial value
+    const mediaWatcher1 = window.matchMedia("(width<50rem)");
+    setScreenSizeSmall(mediaWatcher1.matches);
+
+    //watch for updates
+    function updateIsSmallScreen(e) {
+      setScreenSizeSmall(e.matches);
+    }
+
+    mediaWatcher1.addEventListener("change", updateIsSmallScreen);
+
+    // clean up after ourselves
+    return function cleanup() {
+      mediaWatcher1.removeEventListener("change", updateIsSmallScreen);
+    };
+  });
+
   return (
     <>
       <main className={pageInert ? "location-main inert" : "location-main"}>
@@ -279,6 +301,8 @@ function LocationPage({ pageInert, setPageInert }) {
           </div>
         </section>}
 
+
+
         {/* -------------------- */}
         {/* THE RANGE */}
         {/* -------------------- */}
@@ -314,7 +338,13 @@ function LocationPage({ pageInert, setPageInert }) {
           <div className="rangeGuide--4__bottom">
             <button className="bento__button">&lt;</button>
             <div className="bento__container">
+              {screenSizeSmall && <div className="bento__small">
+              </div>
+              }
 
+              {!screenSizeSmall && <div className="bento__large">
+              </div>
+              }
             </div>
             <button className="bento__button">&gt;</button>
           </div>
