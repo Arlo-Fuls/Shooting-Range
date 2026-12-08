@@ -671,7 +671,7 @@ $bp-large: 75rem;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 1rem;
+    gap: 2rem;
 
     width: 100%;
     position: relative;
@@ -682,9 +682,9 @@ $bp-large: 75rem;
 
   &__container {
     width: 70%;
-    max-width: 62.5rem;
+    max-width: 56.25rem;
     height: 60vh;
-    background-color: blue;
+    // background-color: blue;
 
     @media screen and (max-width: $bp-medium) {
       width: 90%;
@@ -748,7 +748,80 @@ $bp-large: 75rem;
     width: 100%;
     height: 100%;
 
-    display: grid;
+    &--container-1 {
+      height: 100%;
+      width: 100%;
 
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: 23fr 27fr;
+      grid-template-rows: 21fr 29fr;
+
+      grid-template-areas:
+        "im1 im2"
+        "im3 im3";
+    }
+
+    &--container-2 {
+      height: 100%;
+      width: 100%;
+
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: 27fr 28fr;
+      grid-template-rows: 1fr 1fr;
+
+      grid-template-areas:
+        "im1 im3"
+        "im2 im3";
+    }
+
+    &--container-3 {
+      height: 100%;
+      width: 100%;
+
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: 293fr 157fr;
+      grid-template-rows: 100%;
+
+      grid-template-areas:
+        "im1 im2";
+    }
+
+    &--container-4 {
+      height: 100%;
+      width: 100%;
+
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: 2fr 3fr;
+      grid-template-rows: 11fr 9fr;
+
+      grid-template-areas:
+        "im1 im2"
+        "im1 im3";
+    }
+
+  }
+}
+
+.tile {
+  width: 100%;
+  height: 100%;
+  background-color: blue;
+
+  &:nth-last-of-type(1) {
+    grid-area: im1;
+  }
+
+  &:nth-last-of-type(2) {
+    background-color: green;
+    grid-area: im2;
+  }
+
+  &:nth-last-of-type(3) {
+    background-color: red;
+    grid-area: im3;
   }
 }

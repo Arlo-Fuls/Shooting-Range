@@ -261,8 +261,16 @@ function LocationPage({ pageInert, setPageInert }) {
         setGallerySmallIndex(temp);
       }
     }
+    else {
+      if (galleryLargeIndex < 3) {
+        const temp = galleryLargeIndex + 1;
+        setGalleryLargeIndex(temp);
+      } else {
+        const temp = 0;
+        setGalleryLargeIndex(temp);
+      }
+    }
 
-    // add else for big screens
   }
 
   const prevGalleryImage = () => {
@@ -275,7 +283,15 @@ function LocationPage({ pageInert, setPageInert }) {
         setGallerySmallIndex(temp);
       }
     }
-    // add else for big screens
+    else {
+      if (galleryLargeIndex > 0) {
+        const temp = galleryLargeIndex - 1;
+        setGalleryLargeIndex(temp);
+      } else {
+        const temp = 3;
+        setGalleryLargeIndex(temp);
+      }
+    }
   };
 
   return (
@@ -597,6 +613,30 @@ function LocationPage({ pageInert, setPageInert }) {
               }
 
               {!screenSizeSmall && <div className="bento__large">
+
+                {galleryLargeIndex == 0 && <div className="bento__large--container-1">
+                  <div className="tile"></div>
+                  <div className="tile"></div>
+                  <div className="tile"></div>
+                </div>}
+
+                {galleryLargeIndex == 1 && <div className="bento__large--container-2">
+                  <div className="tile"></div>
+                  <div className="tile"></div>
+                  <div className="tile"></div>
+                </div>}
+
+                {galleryLargeIndex == 2 && <div className="bento__large--container-3">
+                  <div className="tile"></div>
+                  <div className="tile"></div>
+                </div>}
+
+                {galleryLargeIndex == 3 && <div className="bento__large--container-4">
+                  <div className="tile"></div>
+                  <div className="tile"></div>
+                  <div className="tile"></div>
+                </div>}
+
               </div>
               }
             </div>
