@@ -169,85 +169,6 @@ function LocationPage({ pageInert, setPageInert }) {
     },
   ]);
 
-  const [galleryImagesMedLarge, setGalleryImagesMedLarge] = useState([
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-12.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-4.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-5.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-6.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-7.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-8.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-9.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-10.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
-    },
-  ]);
-
-  const [galleryImagesLarge, setGalleryImagesLarge] = useState([
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-12.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-4.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-5.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-6.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-7.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-8.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-9.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-10.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
-    },
-    {
-      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
-    },
-  ]);
-
-
 
   // Gallery Buttons
 
@@ -607,7 +528,7 @@ function LocationPage({ pageInert, setPageInert }) {
                   {/*  > 500  */}
                   <source media="(max-width: 50rem)" srcSet={galleryImagesMedSmall[gallerySmallIndex].src} />
                   {/*  Fallback Image  */}
-                  <img decoding="async" loading="lazy" src={galleryImagesFallback[gallerySmallIndex].src} alt={galleryImagesFallback[gallerySmallIndex].alt} />
+                  <img decoding="async" src={galleryImagesFallback[gallerySmallIndex].src} alt={galleryImagesFallback[gallerySmallIndex].alt} />
                 </picture>
               </div>
               }
@@ -615,26 +536,105 @@ function LocationPage({ pageInert, setPageInert }) {
               {!screenSizeSmall && <div className="bento__large">
 
                 {galleryLargeIndex == 0 && <div className="bento__large--container-1">
-                  <div className="tile"></div>
-                  <div className="tile"></div>
-                  <div className="tile"></div>
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-1.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-1.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-1.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
+
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-2.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-2.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-2.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
+
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-3.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-3.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-3.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
                 </div>}
 
                 {galleryLargeIndex == 1 && <div className="bento__large--container-2">
-                  <div className="tile"></div>
-                  <div className="tile"></div>
-                  <div className="tile"></div>
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-4.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-4.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-4.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-5.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-5.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-5.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-6.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-6.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-6.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
                 </div>}
 
                 {galleryLargeIndex == 2 && <div className="bento__large--container-3">
-                  <div className="tile"></div>
-                  <div className="tile"></div>
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-7.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-7.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-7.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-8.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-8.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-8.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
                 </div>}
 
                 {galleryLargeIndex == 3 && <div className="bento__large--container-4">
-                  <div className="tile"></div>
-                  <div className="tile"></div>
-                  <div className="tile"></div>
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-9.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-9.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-9.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-10.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-10.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-10.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
+                  <picture className="tile">
+                    {/*  > 800  */}
+                    <source media="(max-width: 75rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-11.webp" />
+                    {/* >1200 */}
+                    <source media="(min-width: 75.0625rem)" srcSet="src/assets/photos/large-screen/roadmap-4-image-11.webp" />
+                    {/*  Fallback Image  */}
+                    <img decoding="async" src="src/assets/photos/fallback/roadmap-4-image-11.png" alt="A shorter range with two orange bins to use as tables. The images is framed by two trees." />
+                  </picture>
                 </div>}
 
               </div>
