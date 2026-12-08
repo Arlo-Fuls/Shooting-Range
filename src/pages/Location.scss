@@ -674,6 +674,7 @@ $bp-large: 75rem;
     gap: 1rem;
 
     width: 100%;
+    position: relative;
   }
 }
 
@@ -683,6 +684,11 @@ $bp-large: 75rem;
     width: 60%;
     height: 60vh;
     background-color: blue;
+
+    @media screen and (max-width: $bp-medium) {
+      width: 90%;
+
+    }
   }
 
   &__button {
@@ -698,5 +704,26 @@ $bp-large: 75rem;
     justify-content: center;
     align-items: center;
     color: var(--black);
+
+    @media screen and (max-width: $bp-medium) {
+      position: absolute;
+      left: 7%;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 2;
+
+      &:nth-of-type(2) {
+        left: unset;
+        right: 7%;
+      }
+    }
+
+    @media screen and (max-width: $bp-small) {
+      width: 3rem;
+      height: 3rem;
+
+      top: unset;
+      bottom: 0;
+    }
   }
 }
