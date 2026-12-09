@@ -582,7 +582,9 @@ function LocationPage({ pageInert, setPageInert }) {
           </div>
 
           <div className="rangeGuide--4__bottom">
-            <button className="bento__button" onClick={prevGalleryImage}>&lt;</button>
+            <button className="bento__button" onClick={prevGalleryImage}>
+              <img src="src/assets/photos/svgs/arrow-left.svg" alt="" aria-label="Previous Image" />
+            </button>
             <div className="bento__container">
               {screenSizeSmall && <div className="bento__small">
                 <picture className="bento__small--img">
@@ -703,7 +705,9 @@ function LocationPage({ pageInert, setPageInert }) {
               </div>
               }
             </div>
-            <button className="bento__button" onClick={nextGalleryImage}>&gt;</button>
+            <button className="bento__button" onClick={nextGalleryImage}>
+              <img src="src/assets/photos/svgs/arrow-right.svg" alt="" aria-label="Next Image" />
+            </button>
           </div>
 
 

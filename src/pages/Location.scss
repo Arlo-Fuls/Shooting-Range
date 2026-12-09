@@ -711,6 +711,19 @@ $bp-large: 75rem;
     align-items: center;
     color: var(--black);
 
+    transition: all 0.15s ease;
+    cursor: pointer;
+
+    img {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+
+    &:hover {
+      transform: scale(110%);
+
+    }
+
     @media screen and (max-width: $bp-medium) {
       position: absolute;
       left: 7%;
