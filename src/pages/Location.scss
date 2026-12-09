@@ -493,9 +493,9 @@ $bp-large: 75rem;
     display: flex;
     flex-direction: column;
     gap: 2rem;
-    justify-content: start;
+    justify-content: center;
 
-    padding-block: 9rem;
+    // padding-block: 9rem;
 
     p {
       color: var(--white);
