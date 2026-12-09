@@ -90,37 +90,37 @@ function LocationPage({ pageInert, setPageInert }) {
 
   const [galleryImagesSmall, setGalleryImagesSmall] = useState([
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-1.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-2.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-3.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-4.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-4.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-5.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-5.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-6.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-6.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-7.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-7.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-8.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-8.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-9.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-9.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-10.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-10.webp"
     },
     {
-      src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
+      src: "src/assets/photos/small-screen/roadmap-4-image-11.webp"
     },
   ]);
 
@@ -159,6 +159,78 @@ function LocationPage({ pageInert, setPageInert }) {
       src: "src/assets/photos/medium-small-screen/roadmap-4-image-11.webp"
     },
   ]);
+
+  // const [galleryImagesMedLarge, setGalleryImagesMedLarge] = useState([
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-1.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-2.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-3.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-4.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-5.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-6.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-7.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-8.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-9.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-10.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/medium-large-screen/roadmap-4-image-11.webp"
+  //   },
+  // ]);
+
+  // const [galleryImagesLarge, setGalleryImagesLarge] = useState([
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-1.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-2.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-3.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-4.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-5.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-6.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-7.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-8.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-9.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-10.webp"
+  //   },
+  //   {
+  //     src: "src/assets/photos/large-screen/roadmap-4-image-11.webp"
+  //   },
+  // ]);
 
 
   // Gallery Buttons
