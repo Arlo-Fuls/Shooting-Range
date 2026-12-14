@@ -12,8 +12,12 @@ $bp-large: 75rem;
     height: 100%;
     position: relative;
 
+    @media screen and (max-width: $bp-large) {
+      min-height: 26rem;
+    }
+
     @media screen and (max-width: $bp-medium) {
-      min-height: 10rem;
+      min-height: 20rem;
       // padding-bottom: 4rem;
     }
 
@@ -32,10 +36,13 @@ $bp-large: 75rem;
       // clip-path: polygon(0 0, 100% 0, 100% 100%, 0 50%);
       clip-path: polygon(3% 0, 100% 0, 100% 100%, 23% 100%);
 
+      @media screen and (max-width: $bp-large) {
+        clip-path: none;
+      }
+
       // @media screen and (max-width: $bp-large) {
       //   clip-path: polygon(0 0, 100% 0, 100% 100%, 0 70%);
       // }
-
 
       // @media screen and (max-width: $bp-medium) {
       //   clip-path: none;
@@ -53,7 +60,7 @@ $bp-large: 75rem;
 
       h2 {
         font-size: 2.5rem;
-        font-family: 'Aclonica', sans-serif;
+        font-family: "Aclonica", sans-serif;
       }
 
       p {
@@ -83,12 +90,22 @@ $bp-large: 75rem;
   &--do {
     padding-block-end: 2rem;
     padding-inline-end: 2rem;
+
+    @media screen and (max-width: $bp-medium) {
+      padding-inline-end: 0;
+      .rules__text {
+        padding-inline-start: 2rem;
+        padding-inline-end: 2rem;
+      }
+    }
   }
 
   &--dont .rules__text {
     padding-inline-start: 2rem;
+    @media screen and (max-width: $bp-medium) {
+      padding-inline-end: 2rem;
+    }
   }
-
 
   &--safe {
     width: 100%;
@@ -97,9 +114,9 @@ $bp-large: 75rem;
 
     display: grid;
     grid-template-columns: 40% 55%;
+    gap: 1rem;
     justify-items: center;
     align-items: center;
-
 
     margin-block: 7rem;
     padding-block: 3rem;
@@ -111,7 +128,6 @@ $bp-large: 75rem;
 
       display: flex;
       justify-content: center;
-
     }
 
     h3 {
@@ -127,6 +143,19 @@ $bp-large: 75rem;
 
       filter: drop-shadow(0 0 0.25rem var(--black));
     }
+
+    @media screen and (max-width: $bp-large) {
+      grid-template-columns: 30% 65%;
+      &__container {
+        min-height: 0;
+      }
+
+      h3 {
+        font-size: 4.5rem;
+        width: 60%;
+        line-height: 8rem;
+      }
+    }
   }
 
   &__container {
@@ -134,6 +163,9 @@ $bp-large: 75rem;
     width: 100%;
     gap: 6rem;
     align-items: center;
+    @media screen and (max-width: $bp-medium) {
+      align-items: start;
+    }
 
     padding-block-start: 1.25rem;
 
@@ -161,18 +193,44 @@ $bp-large: 75rem;
           right: 0;
         }
       }
+      @media screen and (max-width: $bp-medium) {
+        flex-direction: column-reverse;
+
+        .rules__text {
+          text-align: start;
+          ul {
+            align-items: start;
+          }
+          li {
+            padding-inline-start: 3rem;
+            padding-inline-end: 0;
+          }
+          li:before {
+            left: 0;
+            right: unset;
+          }
+        }
+      }
+    }
+    @media screen and (max-width: $bp-medium) {
+      flex-direction: column-reverse;
     }
   }
 
   &__img {
     width: 47vw;
     height: 28.75rem;
-
+    @media screen and (max-width: $bp-medium) {
+      width: 100%;
+    }
 
     img {
       width: 47vw;
       height: 100%;
       object-fit: cover;
+      @media screen and (max-width: $bp-medium) {
+        width: 100%;
+      }
     }
 
     &--target {
@@ -184,6 +242,12 @@ $bp-large: 75rem;
       transform: translateY(-8%);
 
       z-index: 0;
+
+      @media screen and (max-width: $bp-large) {
+        // width: 100%;
+        height: 100%;
+        transform: translate(-24%, 0);
+      }
     }
   }
 
@@ -199,17 +263,15 @@ $bp-large: 75rem;
       list-style-type: none;
 
       li {
-        padding-block-start: 1rem;
-        padding-inline-start: 3rem;
+        // padding-block-start: 1rem;
+        // padding-inline-start: 3rem;
+        padding: 0.5rem 0 0.5rem 3rem;
+
         font-family: "Akshar", sans-serif;
         font-size: 1.5rem;
         letter-spacing: 0.0625rem;
 
         position: relative;
-
-        // &:first-of-type {
-        //   padding-block-start: 0rem;
-        // }
       }
 
       li:before {
@@ -220,10 +282,25 @@ $bp-large: 75rem;
 
         position: absolute;
         left: 0;
-        top: 30%;
+        // top: 30%;
+
+        top: 50%;
+        transform: translateY(-50%);
       }
     }
+  }
 
+  @media screen and (max-width: $bp-large) {
+    &__container {
+      gap: 3rem;
+    }
+
+    &__text ul {
+      li {
+        font-size: 1.2rem;
+        line-height: 1.45rem;
+      }
+    }
   }
 
   &__divider {

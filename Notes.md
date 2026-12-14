@@ -1,21 +1,29 @@
 # TOGETHER
+
 <!-- STYLING -->
+
 - Check if greener tint to the dark grey looks better
 - Check animation on accordion pannels
 - Finalize hover, focus, and active states
 
 <!-- INFORMATION -->
+
 - Check that all information in the main page is complete
 
 <!-- OPTIMIZATION -->
+
 - Clean up css and main code, delete all commented sections if happy, check to make reusable classes.
 - Look at which fonts and images should be preloaded in head
 - Look at fallback fonts for flashing
 
 <!-- FINISHING TOUCHES -->
+
 - Check if want to add load in animation
 - Double check if design still matches the theme
 
+<!-- FIX -->
+
+- Fix FAQ header. When a different zoom level is used, the pixel breakpoints cause the text to sometimes hang over the black background
 
 # ARLO TO DO
 
@@ -25,8 +33,6 @@
 - Double check accessibility soos gaan, including aria-hidden, aria-label, alt text, etc
 - Add jump to top button for small screens (maybe)
 - Double check if should aria-hide content when inert as well
-
-
 
 # Useful resources
 
